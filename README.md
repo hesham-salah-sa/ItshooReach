@@ -78,3 +78,7 @@ The application is also configured to apply pending migrations during startup.
 ## UI Overview
 
 The MVC UI includes practical enhancements such as styled action buttons, icons, and readable layouts to keep contact management simple and clear.
+
+## Contact
+
+<p align="center"><a href="https://www.linkedin.com/in/theitshoo"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="40" alt="linkedin logo" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:hesham.salah.sa@gmail.com"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email" width="40" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/theitshoo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" /></a></p>
