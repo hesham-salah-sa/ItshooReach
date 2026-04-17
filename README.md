@@ -19,19 +19,27 @@ ItshooReach is an ASP.NET Core MVC contacts management application built with cl
 - Entity Framework Core
 - SQL Server
 - ASP.NET Core Identity
+- Serilog & Audit logging
 
 ## Project Structure
 
 ```text
-.
-|-- ItshooReach.Web/                 # Presentation layer (MVC UI, controllers, startup, middleware)
-|-- ItshooReach.Application/         # Application layer (services, contracts, DTOs, business logic)
-|-- ItshooReach.Infrastructure/      # Data access layer (DbContext, repositories, EF Core migrations)
-|-- ItshooReach.ControllerTests/     # Unit tests for MVC controllers
-|-- ItshooReach.ServiceTests/        # Unit tests for application services
-|-- ItshooReach.IntegrationTests/    # Integration tests for end-to-end web behavior
-|-- docs/assets/                     # README and documentation assets (banner/images)
-`-- ItshooReach.sln                  # Solution entry point
+├── src/                              # All production source code
+│   ├── ItshooReach.Web/              # Presentation layer (MVC UI, controllers, middleware)
+│   ├── ItshooReach.Application/      # Application layer (services, DTOs, interfaces)
+│   └── ItshooReach.Infrastructure/   # Infrastructure (EF Core, DbContext, repositories)
+│
+├── tests/                            # All test projects grouped together
+│   ├── ItshooReach.ControllerTests/  # Unit tests for controllers
+│   ├── ItshooReach.ServiceTests/     # Unit tests for application services
+│   └── ItshooReach.IntegrationTests/ # Integration / end-to-end tests
+│
+├── docs/                             # Documentation
+│   └── assets/                       # Images, banners, diagrams
+│
+├── .gitignore
+├── README.md
+└── ItshooReach.sln                   # Solution file
 ```
 
 The solution follows a layered architecture where the web project depends on the application layer, and the infrastructure layer provides persistence details.
@@ -46,12 +54,9 @@ The solution follows a layered architecture where the web project depends on the
 
 ## Database Setup
 
-1. Open `ItshooReach.Web/appsettings.json`.
-2. Locate the `ItshooReachDB` connection string key.
-3. Replace the connection string value with your local SQL Server/LocalDB instance details.
-4. Save the file and continue with migrations or app startup.
-
-> Do not commit real environment-specific credentials to source control.
+1. Locate the `ItshooReachDB` connection string key.
+2. Replace the connection string value with your local SQL Server/LocalDB instance details.
+3. Save the file and continue with migrations or app startup.
 
 ## Running the Application
 
