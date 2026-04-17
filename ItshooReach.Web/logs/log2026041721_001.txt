@@ -1,0 +1,571 @@
+2026-04-17 21:04:05.449 +02:00 [INF] User profile is available. Using 'C:\Users\Hesham\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-17 21:04:06.170 +02:00 [INF] Now listening on: http://localhost:5153
+2026-04-17 21:04:13.381 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/ - null null
+2026-04-17 21:04:15.512 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+2026-04-17 21:04:15.772 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-17 21:04:15.805 +02:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-04-17 21:04:15.840 +02:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5153/Account/Login?ReturnUrl=%2F
+2026-04-17 21:04:15.866 +02:00 [INF] HTTP GET / responded 302 in 365.9000 ms
+2026-04-17 21:04:15.916 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/ - 302 null null 2554.8683ms
+2026-04-17 21:04:15.945 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Account/Login?ReturnUrl=%2F - null null
+2026-04-17 21:04:15.992 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2026-04-17 21:04:16.419 +02:00 [INF] Executing endpoint 'ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web)'
+2026-04-17 21:04:17.273 +02:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ItshooReach.Web.Controllers.AccountController (ItshooReach.Web).
+2026-04-17 21:04:17.373 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:17.426 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:17.475 +02:00 [INF] Executing ViewResult, running view Login.
+2026-04-17 21:04:18.323 +02:00 [INF] Executed ViewResult - view Login executed in 868.1528ms.
+2026-04-17 21:04:18.357 +02:00 [INF] Executed action ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web) in 1062.5473ms
+2026-04-17 21:04:18.363 +02:00 [INF] Executed endpoint 'ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web)'
+2026-04-17 21:04:18.370 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:04:18 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+X-Frame-Options: [Redacted]
+2026-04-17 21:04:18.396 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:04:18.398 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Stylesheet.css - null null
+2026-04-17 21:04:18.381 +02:00 [INF] HTTP GET /Account/Login responded 200 in 2389.0026 ms
+2026-04-17 21:04:18.528 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:04:18.667 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 270.6333ms
+2026-04-17 21:04:18.672 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Stylesheet.css
+2026-04-17 21:04:18.692 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 2747.2993ms
+2026-04-17 21:04:18.794 +02:00 [INF] Sending file. Request path: '/Stylesheet.css'. Physical path: 'D:\Theitshoo\Carrer\Projects\ItshooReach_t\ItshooReach.Web\wwwroot\StyleSheet.css'
+2026-04-17 21:04:18.876 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Fri, 17 Apr 2026 19:04:18 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Fri, 17 Apr 2026 15:18:37 GMT
+Content-Length: 11471
+2026-04-17 21:04:18.883 +02:00 [INF] HTTP GET /Stylesheet.css responded 200 in 210.7965 ms
+2026-04-17 21:04:18.893 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Stylesheet.css - 200 11471 text/css 494.8753ms
+2026-04-17 21:04:18.936 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 407.7474ms
+2026-04-17 21:04:19.073 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/jquery.validate.unobtrusive.min.js - null null
+2026-04-17 21:04:19.435 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /jquery.validate.unobtrusive.min.js
+2026-04-17 21:04:19.454 +02:00 [INF] Sending file. Request path: '/jquery.validate.unobtrusive.min.js'. Physical path: 'D:\Theitshoo\Carrer\Projects\ItshooReach_t\ItshooReach.Web\wwwroot\jquery.validate.unobtrusive.min.js'
+2026-04-17 21:04:19.474 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/javascript
+Date: Fri, 17 Apr 2026 19:04:19 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 25 Jun 2025 06:24:56 GMT
+Content-Length: 5867
+2026-04-17 21:04:19.477 +02:00 [INF] HTTP GET /jquery.validate.unobtrusive.min.js responded 200 in 41.8319 ms
+2026-04-17 21:04:19.480 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/jquery.validate.unobtrusive.min.js - 200 5867 text/javascript 407.4103ms
+2026-04-17 21:04:19.943 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/favicon.ico - null null
+2026-04-17 21:04:19.947 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /favicon.ico
+2026-04-17 21:04:19.975 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\Theitshoo\Carrer\Projects\ItshooReach_t\ItshooReach.Web\wwwroot\favicon.ico'
+2026-04-17 21:04:19.988 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: image/x-icon
+Date: Fri, 17 Apr 2026 19:04:19 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 25 Jun 2025 06:24:56 GMT
+Content-Length: 5430
+2026-04-17 21:04:19.997 +02:00 [INF] HTTP GET /favicon.ico responded 200 in 50.3793 ms
+2026-04-17 21:04:20.745 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/favicon.ico - 200 5430 image/x-icon 801.8155ms
+2026-04-17 21:04:29.415 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5153/Account/Login?ReturnUrl=%2F - application/x-www-form-urlencoded 230
+2026-04-17 21:04:29.499 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: POST
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2026-04-17 21:04:29.516 +02:00 [INF] Executing endpoint 'ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web)'
+2026-04-17 21:04:29.568 +02:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ItshooReach.Application.DTO.LoginDTO, System.String) on controller ItshooReach.Web.Controllers.AccountController (ItshooReach.Web).
+2026-04-17 21:04:29.682 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:32.535 +02:00 [INF] Executed DbCommand (1,048ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-04-17 21:04:32.626 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:32.643 +02:00 [INF] Executing ViewResult, running view Login.
+2026-04-17 21:04:32.668 +02:00 [INF] Executed ViewResult - view Login executed in 26.0059ms.
+2026-04-17 21:04:32.754 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:04:32.762 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:04:32.840 +02:00 [INF] Executed action ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web) in 3262.869ms
+2026-04-17 21:04:32.845 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 90.7296ms
+2026-04-17 21:04:32.885 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 124.0178ms
+2026-04-17 21:04:32.890 +02:00 [INF] Executed endpoint 'ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web)'
+2026-04-17 21:04:32.919 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:04:31 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+2026-04-17 21:04:32.921 +02:00 [INF] HTTP POST /Account/Login responded 200 in 3422.1633 ms
+2026-04-17 21:04:32.962 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5153/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 3547.0799ms
+2026-04-17 21:04:37.097 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Account/Register - null null
+2026-04-17 21:04:37.185 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Register
+2026-04-17 21:04:37.188 +02:00 [INF] Executing endpoint 'ItshooReach.Web.Controllers.AccountController.Register (ItshooReach.Web)'
+2026-04-17 21:04:37.198 +02:00 [INF] Route matched with {action = "Register", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ItshooReach.Web.Controllers.AccountController (ItshooReach.Web).
+2026-04-17 21:04:37.263 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:37.267 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:37.271 +02:00 [INF] Executing ViewResult, running view Register.
+2026-04-17 21:04:37.524 +02:00 [INF] Executed ViewResult - view Register executed in 254.8246ms.
+2026-04-17 21:04:37.531 +02:00 [INF] Executed action ItshooReach.Web.Controllers.AccountController.Register (ItshooReach.Web) in 320.9946ms
+2026-04-17 21:04:37.533 +02:00 [INF] Executed endpoint 'ItshooReach.Web.Controllers.AccountController.Register (ItshooReach.Web)'
+2026-04-17 21:04:37.535 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:04:36 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+2026-04-17 21:04:37.536 +02:00 [INF] HTTP GET /Account/Register responded 200 in 351.6580 ms
+2026-04-17 21:04:37.561 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:04:37.564 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:04:37.565 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Account/Register - 200 null text/html; charset=utf-8 467.757ms
+2026-04-17 21:04:37.634 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 73.3083ms
+2026-04-17 21:04:37.649 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 85.1757ms
+2026-04-17 21:04:44.561 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Account/IsEmailAlreadyRegistered?Email=theitshoo.drive%40gmail.com - null null
+2026-04-17 21:04:44.601 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/IsEmailAlreadyRegistered
+2026-04-17 21:04:44.609 +02:00 [INF] Executing endpoint 'ItshooReach.Web.Controllers.AccountController.IsEmailAlreadyRegistered (ItshooReach.Web)'
+2026-04-17 21:04:44.635 +02:00 [INF] Route matched with {action = "IsEmailAlreadyRegistered", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] IsEmailAlreadyRegistered(System.String) on controller ItshooReach.Web.Controllers.AccountController (ItshooReach.Web).
+2026-04-17 21:04:44.641 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:44.976 +02:00 [INF] Executed DbCommand (22ms) [Parameters=[@normalizedEmail='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @normalizedEmail
+2026-04-17 21:04:45.020 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:04:45.096 +02:00 [INF] Executing JsonResult, writing value of type 'System.Boolean'.
+2026-04-17 21:04:45.118 +02:00 [INF] Executed action ItshooReach.Web.Controllers.AccountController.IsEmailAlreadyRegistered (ItshooReach.Web) in 479.2648ms
+2026-04-17 21:04:45.127 +02:00 [INF] Executed endpoint 'ItshooReach.Web.Controllers.AccountController.IsEmailAlreadyRegistered (ItshooReach.Web)'
+2026-04-17 21:04:45.131 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: application/json; charset=utf-8
+Date: Fri, 17 Apr 2026 19:04:45 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+2026-04-17 21:04:45.137 +02:00 [INF] HTTP GET /Account/IsEmailAlreadyRegistered responded 200 in 535.8080 ms
+2026-04-17 21:04:45.152 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Account/IsEmailAlreadyRegistered?Email=theitshoo.drive%40gmail.com - 200 null application/json; charset=utf-8 591.538ms
+2026-04-17 21:05:01.686 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5153/Account/Register - application/x-www-form-urlencoded 313
+2026-04-17 21:05:01.795 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: POST
+Scheme: http
+PathBase: 
+Path: /Account/Register
+2026-04-17 21:05:01.806 +02:00 [INF] Executing endpoint 'ItshooReach.Web.Controllers.AccountController.Register (ItshooReach.Web)'
+2026-04-17 21:05:01.838 +02:00 [INF] Route matched with {action = "Register", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(ItshooReach.Application.DTO.RegisterDTO) on controller ItshooReach.Web.Controllers.AccountController (ItshooReach.Web).
+2026-04-17 21:05:01.865 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:02.226 +02:00 [INF] Executed DbCommand (39ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-04-17 21:05:03.105 +02:00 [INF] Executed DbCommand (93ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (DbType = DateTimeOffset), @p7='?' (Size = 256), @p8='?' (Size = 256), @p9='?' (Size = 4000), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (DbType = Boolean), @p13='?' (Size = 4000), @p14='?' (DbType = Boolean), @p15='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [Email], [EmailConfirmed], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PersonName], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-04-17 21:05:03.224 +02:00 [INF] Executed DbCommand (19ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-04-17 21:05:03.296 +02:00 [INF] Executed DbCommand (10ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-04-17 21:05:03.414 +02:00 [INF] Executed DbCommand (37ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (Size = 256), @p3='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetRoles] ([Id], [ConcurrencyStamp], [Name], [NormalizedName])
+VALUES (@p0, @p1, @p2, @p3);
+2026-04-17 21:05:03.645 +02:00 [INF] Executed DbCommand (119ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-04-17 21:05:04.082 +02:00 [INF] Executed DbCommand (39ms) [Parameters=[@p='?' (DbType = Guid), @p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[RoleId]
+FROM [AspNetUserRoles] AS [a]
+WHERE [a].[UserId] = @p AND [a].[RoleId] = @p0
+2026-04-17 21:05:04.144 +02:00 [INF] Executed DbCommand (48ms) [Parameters=[@normalizedRoleName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedRoleName
+2026-04-17 21:05:04.357 +02:00 [INF] Executed DbCommand (48ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-04-17 21:05:04.631 +02:00 [INF] Executed DbCommand (124ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p17='?' (DbType = Guid), @p2='?' (DbType = Int32), @p3='?' (Size = 4000), @p18='?' (Size = 4000), @p4='?' (Size = 256), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (DbType = DateTimeOffset), @p8='?' (Size = 256), @p9='?' (Size = 256), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (Size = 4000), @p13='?' (DbType = Boolean), @p14='?' (Size = 4000), @p15='?' (DbType = Boolean), @p16='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [AspNetUserRoles] ([RoleId], [UserId])
+VALUES (@p0, @p1);
+UPDATE [AspNetUsers] SET [AccessFailedCount] = @p2, [ConcurrencyStamp] = @p3, [Email] = @p4, [EmailConfirmed] = @p5, [LockoutEnabled] = @p6, [LockoutEnd] = @p7, [NormalizedEmail] = @p8, [NormalizedUserName] = @p9, [PasswordHash] = @p10, [PersonName] = @p11, [PhoneNumber] = @p12, [PhoneNumberConfirmed] = @p13, [SecurityStamp] = @p14, [TwoFactorEnabled] = @p15, [UserName] = @p16
+OUTPUT 1
+WHERE [Id] = @p17 AND [ConcurrencyStamp] = @p18;
+2026-04-17 21:05:04.785 +02:00 [INF] Executed DbCommand (24ms) [Parameters=[@user_Id='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @user_Id
+2026-04-17 21:05:05.025 +02:00 [INF] Executed DbCommand (115ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @userId
+2026-04-17 21:05:05.063 +02:00 [INF] Executed DbCommand (15ms) [Parameters=[@normalizedName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @normalizedName
+2026-04-17 21:05:05.116 +02:00 [INF] Executed DbCommand (17ms) [Parameters=[@role_Id='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @role_Id
+2026-04-17 21:05:05.154 +02:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-04-17 21:05:05.160 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:05.164 +02:00 [INF] Executing RedirectResult, redirecting to /Persons/Index.
+2026-04-17 21:05:05.168 +02:00 [INF] Executed action ItshooReach.Web.Controllers.AccountController.Register (ItshooReach.Web) in 3325.6172ms
+2026-04-17 21:05:05.171 +02:00 [INF] Executed endpoint 'ItshooReach.Web.Controllers.AccountController.Register (ItshooReach.Web)'
+2026-04-17 21:05:05.177 +02:00 [INF] Response:
+StatusCode: 302
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Location: /Persons/Index
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+My-Key-From-Global: [Redacted]
+2026-04-17 21:05:05.182 +02:00 [INF] HTTP POST /Account/Register responded 302 in 3387.5688 ms
+2026-04-17 21:05:05.185 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5153/Account/Register - 302 null null 3498.7513ms
+2026-04-17 21:05:05.274 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Persons/Index - null null
+2026-04-17 21:05:05.287 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+2026-04-17 21:05:05.307 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web)'
+2026-04-17 21:05:05.357 +02:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ItshooReach.Web).
+2026-04-17 21:05:05.439 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:05.441 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:05.443 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:05.447 +02:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2026-04-17 21:05:05.455 +02:00 [INF] Index action method of PersonsController
+2026-04-17 21:05:05.495 +02:00 [INF] GetFilteredPersons of PersonsService
+2026-04-17 21:05:05.552 +02:00 [INF] GetAllPersons of PersonsRepository
+2026-04-17 21:05:05.818 +02:00 [INF] Executed DbCommand (58ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceiveNewsLetters], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-04-17 21:05:05.840 +02:00 [INF] Time for Filtered Persons from Database completed in 301.0 ms
+2026-04-17 21:05:05.865 +02:00 [INF] GetSortedPersons of PersonsService
+2026-04-17 21:05:05.873 +02:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2026-04-17 21:05:05.886 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:05.887 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:05.889 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:05.895 +02:00 [INF] PersonsListResultFilter.OnResultExecutionAsync - before
+2026-04-17 21:05:05.918 +02:00 [INF] Executing ViewResult, running view Index.
+2026-04-17 21:05:06.248 +02:00 [INF] Executed ViewResult - view Index executed in 331.984ms.
+2026-04-17 21:05:06.308 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:05:06.308 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:05:06.406 +02:00 [INF] PersonsListResultFilter.OnResultExecutionAsync - after
+2026-04-17 21:05:06.419 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 111.4557ms
+2026-04-17 21:05:06.581 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 273.3385ms
+2026-04-17 21:05:06.674 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web) in 1262.2786ms
+2026-04-17 21:05:06.712 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web)'
+2026-04-17 21:05:06.713 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:05:05 GMT
+Server: Kestrel
+Last-Modified: 2026-04-17 21:05
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+MyKey-FromAction: [Redacted]
+My-Key-From-Controller: [Redacted]
+2026-04-17 21:05:06.715 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 1427.4167 ms
+2026-04-17 21:05:06.717 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Persons/Index - 200 null text/html; charset=utf-8 1443.9019ms
+2026-04-17 21:05:10.311 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Persons/Create - null null
+2026-04-17 21:05:10.492 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Create
+2026-04-17 21:05:10.499 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Create (ItshooReach.Web)'
+2026-04-17 21:05:11.189 +02:00 [INF] Route matched with {action = "Create", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create() on controller CRUDExample.Controllers.PersonsController (ItshooReach.Web).
+2026-04-17 21:05:11.343 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:11.346 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:11.347 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:11.393 +02:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CountryID], [c].[CountryName]
+FROM [Countries] AS [c]
+2026-04-17 21:05:11.595 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:11.600 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:11.602 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:11.616 +02:00 [INF] Executing ViewResult, running view Create.
+2026-04-17 21:05:11.914 +02:00 [INF] Executed ViewResult - view Create executed in 310.1614ms.
+2026-04-17 21:05:11.953 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:05:11.960 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:05:12.111 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Create (ItshooReach.Web) in 767.6288ms
+2026-04-17 21:05:12.132 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 179.4428ms
+2026-04-17 21:05:12.169 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 209.921ms
+2026-04-17 21:05:12.183 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Create (ItshooReach.Web)'
+2026-04-17 21:05:12.251 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:05:11 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+my-key: [Redacted]
+My-Key-From-Controller: [Redacted]
+2026-04-17 21:05:12.254 +02:00 [INF] HTTP GET /Persons/Create responded 200 in 1762.2774 ms
+2026-04-17 21:05:12.259 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Persons/Create - 200 null text/html; charset=utf-8 1947.2108ms
+2026-04-17 21:05:28.426 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5153/Persons/Create - application/x-www-form-urlencoded 416
+2026-04-17 21:05:28.640 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: POST
+Scheme: http
+PathBase: 
+Path: /Persons/Create
+2026-04-17 21:05:28.654 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Create (ItshooReach.Web)'
+2026-04-17 21:05:28.690 +02:00 [INF] Route matched with {action = "Create", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(ServiceContracts.DTO.PersonAddRequest) on controller CRUDExample.Controllers.PersonsController (ItshooReach.Web).
+2026-04-17 21:05:28.699 +02:00 [INF] FeatureDisabledResourceFilter.OnResourceExecutionAsync - before
+2026-04-17 21:05:28.763 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:28.782 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:29.531 +02:00 [INF] Executed DbCommand (489ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 200), @p2='?' (DbType = Guid), @p3='?' (DbType = DateTime2), @p4='?' (Size = 40), @p5='?' (Size = 10), @p6='?' (Size = 40), @p7='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Persons] ([PersonID], [Address], [CountryID], [DateOfBirth], [Email], [Gender], [PersonName], [ReceiveNewsLetters])
+OUTPUT INSERTED.[TaxIdentificationNumber]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+2026-04-17 21:05:29.802 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:29.806 +02:00 [INF] In after logic of PersonsCreateAndEdit Action filter
+2026-04-17 21:05:29.810 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:29.816 +02:00 [INF] Executing RedirectResult, redirecting to /Persons/Index.
+2026-04-17 21:05:29.931 +02:00 [INF] FeatureDisabledResourceFilter.OnResourceExecutionAsync - after
+2026-04-17 21:05:29.973 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Create (ItshooReach.Web) in 1280.7805ms
+2026-04-17 21:05:29.990 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Create (ItshooReach.Web)'
+2026-04-17 21:05:29.993 +02:00 [INF] Response:
+StatusCode: 302
+Location: /Persons/Index
+My-Key-From-Global: [Redacted]
+My-Key-From-Controller: [Redacted]
+2026-04-17 21:05:29.995 +02:00 [INF] HTTP POST /Persons/Create responded 302 in 1355.1745 ms
+2026-04-17 21:05:30.000 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5153/Persons/Create - 302 null null 1573.8941ms
+2026-04-17 21:05:30.026 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Persons/Index - null null
+2026-04-17 21:05:30.035 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+2026-04-17 21:05:30.091 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web)'
+2026-04-17 21:05:30.790 +02:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ItshooReach.Web).
+2026-04-17 21:05:30.993 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:30.994 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:30.995 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:31.017 +02:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2026-04-17 21:05:31.019 +02:00 [INF] Index action method of PersonsController
+2026-04-17 21:05:31.020 +02:00 [INF] GetFilteredPersons of PersonsService
+2026-04-17 21:05:31.147 +02:00 [INF] GetAllPersons of PersonsRepository
+2026-04-17 21:05:31.583 +02:00 [INF] Executed DbCommand (80ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceiveNewsLetters], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-04-17 21:05:32.190 +02:00 [INF] Time for Filtered Persons from Database completed in 1042.8 ms
+2026-04-17 21:05:32.657 +02:00 [INF] GetSortedPersons of PersonsService
+2026-04-17 21:05:32.682 +02:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2026-04-17 21:05:32.693 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:32.705 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:32.732 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:32.762 +02:00 [INF] PersonsListResultFilter.OnResultExecutionAsync - before
+2026-04-17 21:05:32.839 +02:00 [INF] Executing ViewResult, running view Index.
+2026-04-17 21:05:32.850 +02:00 [INF] Executed ViewResult - view Index executed in 11.3277ms.
+2026-04-17 21:05:32.888 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:05:32.986 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:05:33.261 +02:00 [INF] PersonsListResultFilter.OnResultExecutionAsync - after
+2026-04-17 21:05:33.285 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 397.4839ms
+2026-04-17 21:05:33.359 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web) in 2367.2124ms
+2026-04-17 21:05:33.387 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 401.2775ms
+2026-04-17 21:05:33.423 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web)'
+2026-04-17 21:05:33.490 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:05:32 GMT
+Server: Kestrel
+Last-Modified: 2026-04-17 21:05
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+MyKey-FromAction: [Redacted]
+My-Key-From-Controller: [Redacted]
+2026-04-17 21:05:33.491 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 3456.1468 ms
+2026-04-17 21:05:33.733 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Persons/Index - 200 null text/html; charset=utf-8 3707.1875ms
+2026-04-17 21:05:43.929 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Persons/Index - null null
+2026-04-17 21:05:43.967 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+2026-04-17 21:05:43.990 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web)'
+2026-04-17 21:05:43.992 +02:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ItshooReach.Web).
+2026-04-17 21:05:43.995 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:43.996 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:43.997 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:43.999 +02:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2026-04-17 21:05:44.002 +02:00 [INF] Index action method of PersonsController
+2026-04-17 21:05:44.003 +02:00 [INF] GetFilteredPersons of PersonsService
+2026-04-17 21:05:44.005 +02:00 [INF] GetAllPersons of PersonsRepository
+2026-04-17 21:05:44.020 +02:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceiveNewsLetters], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-04-17 21:05:44.141 +02:00 [INF] Time for Filtered Persons from Database completed in 136.2 ms
+2026-04-17 21:05:44.168 +02:00 [INF] GetSortedPersons of PersonsService
+2026-04-17 21:05:44.175 +02:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2026-04-17 21:05:44.209 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:44.213 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:44.215 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:44.216 +02:00 [INF] PersonsListResultFilter.OnResultExecutionAsync - before
+2026-04-17 21:05:44.221 +02:00 [INF] Executing ViewResult, running view Index.
+2026-04-17 21:05:44.229 +02:00 [INF] Executed ViewResult - view Index executed in 8.5079ms.
+2026-04-17 21:05:44.289 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:05:44.323 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:05:44.487 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 197.6527ms
+2026-04-17 21:05:44.329 +02:00 [INF] PersonsListResultFilter.OnResultExecutionAsync - after
+2026-04-17 21:05:45.036 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 713.214ms
+2026-04-17 21:05:45.056 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web) in 1062.1295ms
+2026-04-17 21:05:45.148 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ItshooReach.Web)'
+2026-04-17 21:05:45.150 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:05:44 GMT
+Server: Kestrel
+Last-Modified: 2026-04-17 21:05
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+MyKey-FromAction: [Redacted]
+My-Key-From-Controller: [Redacted]
+2026-04-17 21:05:45.151 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 1184.7293 ms
+2026-04-17 21:05:45.154 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Persons/Index - 200 null text/html; charset=utf-8 1224.9863ms
+2026-04-17 21:05:49.713 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Account/Logout - null null
+2026-04-17 21:05:49.844 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Logout
+2026-04-17 21:05:49.847 +02:00 [INF] Executing endpoint 'ItshooReach.Web.Controllers.AccountController.Logout (ItshooReach.Web)'
+2026-04-17 21:05:49.871 +02:00 [INF] Route matched with {action = "Logout", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller ItshooReach.Web.Controllers.AccountController (ItshooReach.Web).
+2026-04-17 21:05:49.892 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:49.902 +02:00 [INF] AuthenticationScheme: Identity.Application signed out.
+2026-04-17 21:05:49.908 +02:00 [INF] AuthenticationScheme: Identity.External signed out.
+2026-04-17 21:05:49.911 +02:00 [INF] AuthenticationScheme: Identity.TwoFactorUserId signed out.
+2026-04-17 21:05:49.916 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:49.917 +02:00 [INF] Executing RedirectResult, redirecting to /Persons/Index.
+2026-04-17 21:05:49.919 +02:00 [INF] Executed action ItshooReach.Web.Controllers.AccountController.Logout (ItshooReach.Web) in 26.8138ms
+2026-04-17 21:05:49.921 +02:00 [INF] Executed endpoint 'ItshooReach.Web.Controllers.AccountController.Logout (ItshooReach.Web)'
+2026-04-17 21:05:49.925 +02:00 [INF] Response:
+StatusCode: 302
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Location: /Persons/Index
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+My-Key-From-Global: [Redacted]
+2026-04-17 21:05:49.926 +02:00 [INF] HTTP GET /Account/Logout responded 302 in 81.6006 ms
+2026-04-17 21:05:49.930 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Account/Logout - 302 null null 216.9625ms
+2026-04-17 21:05:49.940 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Persons/Index - null null
+2026-04-17 21:05:49.948 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+2026-04-17 21:05:49.950 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-17 21:05:49.952 +02:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-04-17 21:05:49.954 +02:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5153/Account/Login?ReturnUrl=%2FPersons%2FIndex
+2026-04-17 21:05:49.955 +02:00 [INF] HTTP GET /Persons/Index responded 302 in 7.0682 ms
+2026-04-17 21:05:49.958 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Persons/Index - 302 null null 17.876ms
+2026-04-17 21:05:49.982 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/Account/Login?ReturnUrl=%2FPersons%2FIndex - null null
+2026-04-17 21:05:49.998 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+2026-04-17 21:05:50.001 +02:00 [INF] Executing endpoint 'ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web)'
+2026-04-17 21:05:50.005 +02:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ItshooReach.Web.Controllers.AccountController (ItshooReach.Web).
+2026-04-17 21:05:50.016 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:50.019 +02:00 [INF] Before logic - ResponseHeaderActionFilter
+2026-04-17 21:05:50.022 +02:00 [INF] Executing ViewResult, running view Login.
+2026-04-17 21:05:50.033 +02:00 [INF] Executed ViewResult - view Login executed in 10.9278ms.
+2026-04-17 21:05:50.079 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-17 21:05:50.086 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5153/_vs/browserLink - null null
+2026-04-17 21:05:50.192 +02:00 [INF] Executed action ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web) in 176.7694ms
+2026-04-17 21:05:50.213 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_framework/aspnetcore-browser-refresh.js - 200 14935 application/javascript; charset=utf-8 134.618ms
+2026-04-17 21:05:50.381 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/_vs/browserLink - 200 null text/javascript; charset=UTF-8 295.067ms
+2026-04-17 21:05:50.384 +02:00 [INF] Executed endpoint 'ItshooReach.Web.Controllers.AccountController.Login (ItshooReach.Web)'
+2026-04-17 21:05:50.450 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 17 Apr 2026 19:05:49 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Transfer-Encoding: chunked
+My-Key-From-Global: [Redacted]
+2026-04-17 21:05:50.451 +02:00 [INF] HTTP GET /Account/Login responded 200 in 453.7403 ms
+2026-04-17 21:05:50.456 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5153/Account/Login?ReturnUrl=%2FPersons%2FIndex - 200 null text/html; charset=utf-8 474.2012ms
