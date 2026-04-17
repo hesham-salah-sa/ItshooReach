@@ -24,6 +24,7 @@ ItshooReach is an ASP.NET Core MVC contacts management application built with cl
 ## Project Structure
 
 ```text
+ItshooReach/
 ├── src/                              # All production source code
 │   ├── ItshooReach.Web/              # Presentation layer (MVC UI, controllers, middleware)
 │   ├── ItshooReach.Application/      # Application layer (services, DTOs, interfaces)
