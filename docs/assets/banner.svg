@@ -5,10 +5,24 @@
       <stop offset="1" stop-color="#1e293b"/>
     </linearGradient>
   </defs>
+
   <rect width="1000" height="200" rx="12" fill="url(#g)"/>
-  <text x="40" y="80" font-family="Segoe UI, Roboto, Arial" font-size="36" fill="#ffffff" font-weight="700">Wassyyiah</text>
-  <text x="40" y="120" font-family="Segoe UI, Roboto, Arial" font-size="18" fill="#cbd5e1">Islamic Digital Will Management</text>
+
+  <text x="40" y="80" font-family="Segoe UI, Roboto, Arial" font-size="36" fill="#ffffff" font-weight="700">
+    ItshooReach
+  </text>
+
+  <text x="40" y="120" font-family="Segoe UI, Roboto, Arial" font-size="18" fill="#cbd5e1">
+    Simple Contact Manager
+  </text>
+
   <g transform="translate(820,40)" opacity="0.95">
-    <text x="30" y="68" text-anchor="middle" font-family="Segoe UI, Roboto, Arial" font-size="36" fill="#fff" font-weight="700">Hesham Salah</text>
+    <text x="30" y="68" text-anchor="middle" font-family="Segoe UI, Roboto, Arial" font-size="36" fill="#fff" font-weight="700">
+      Hesham Salah
+    </text>
+
+    <text x="30" y="105" text-anchor="middle" font-family="Segoe UI, Roboto, Arial" font-size="16" fill="#cbd5e1">
+      Learning Purpose
+    </text>
   </g>
 </svg>
